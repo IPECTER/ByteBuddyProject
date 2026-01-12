@@ -1,6 +1,0 @@
-Manifest-Version: 1.0
-Agent-Class: kr.rtustudio.bbp.agent.Installer
-Premain-Class: kr.rtustudio.bbp.agent.Installer
-Can-Redefine-Classes: true
-Can-Retransform-Classes: true
-
