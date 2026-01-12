@@ -1,0 +1,9 @@
+name: '${name}'
+version: '${version}'
+main: '${main}'
+description: 'ByteBuddyProject for Optimization'
+api-version: '${api_version}'
+depend: [ ]
+load: STARTUP
+softdepend: [ ]
+authors: [ '${author}' ]
